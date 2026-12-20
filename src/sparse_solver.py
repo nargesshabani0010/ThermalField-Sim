@@ -13,7 +13,7 @@ def build_laplacian_2d(n: int) -> sp.csr_array:
     Build the 2D discrete Laplacian matrix for an n x n interior grid
     using a 5-point finite difference stencil in CSR sparse format.
     """
-    main_diag = 4.0 * np.ones(n)
+    main_diag = 2.0 * np.ones(n)
     off_diag = -1.0 * np.ones(n - 1)
 
     # 1D tridiagonal block
